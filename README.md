@@ -1,18 +1,16 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mostafa Munir — Software Engineer. From business problems to digital solutions." width="100%" />
+  <img src="assets/banner.svg" alt="Mostafa Munir — Software Engineer | Mobile & Full-Stack Development. From business problems to digital solutions." width="100%" />
 </p>
 
 ## About Me
 
-I'm a software engineer focused on building maintainable, scalable, and cost-conscious digital solutions.
+I'm a software engineer focused on mobile and cross-platform applications, with a growing specialization in full-stack development. My goal is to build practical, maintainable business solutions while balancing performance, security, and operating costs.
 
-My background includes Flutter, Dart, UI/UX design, cross-platform development, and REST API integration. I'm expanding my expertise toward full-stack engineering, including TypeScript, Cloudflare Workers, D1, R2, and SQL.
-
-I use AI-assisted development tools such as Codex, structured prompts, and project context to support engineering work, with human review and verification.
+My practical background includes Flutter, Dart, UI/UX design, state management, and REST API integration. I'm currently developing my backend and cloud engineering skills with TypeScript, Cloudflare Workers, D1, R2, and SQL.
 
 ## Tech Stack
 
-**Mobile & UI**
+**Mobile & Frontend**
 
 ![Flutter](https://img.shields.io/badge/Flutter-15283B?style=flat-square&logo=flutter&logoColor=54C5F8) ![Dart](https://img.shields.io/badge/Dart-15283B?style=flat-square&logo=dart&logoColor=00B4AB) ![BLoC / Cubit](https://img.shields.io/badge/BLoC%20%2F%20Cubit-15283B?style=flat-square&logo=flutter&logoColor=38BDF8) ![Figma](https://img.shields.io/badge/Figma-15283B?style=flat-square&logo=figma&logoColor=F24E1E)
 
@@ -34,9 +32,12 @@ I use AI-assisted development tools such as Codex, structured prompts, and proje
 - Database design, authentication, authorization, and security reviews.
 - Automated testing, code review, performance, and technical documentation.
 - Infrastructure selection and operating cost optimization based on project requirements.
-- AI-assisted engineering with Codex, structured prompting, and human verification.
 
 These are practices I am developing and integrating into my workflow, not claims of specialist certification or completed security audits.
+
+## Development Workflow
+
+I use Git, GitHub, and AI-assisted engineering tools such as Codex with structured prompts, project context, code review, and human verification. AI supports the development process; engineering decisions and validation remain essential.
 
 ## Evidence & Project Documentation
 
