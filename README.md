@@ -4,9 +4,11 @@
 
 ## About Me
 
-I'm a software engineer focused on Flutter, cross-platform applications, and practical business solutions. I combine UI/UX design with modular application development, REST API integration, and maintainable code.
+I'm a software engineer focused on building maintainable, scalable, and cost-conscious digital solutions.
 
-I'm expanding my backend engineering skills to build end-to-end commerce solutions.
+My background includes Flutter, Dart, UI/UX design, cross-platform development, and REST API integration. I'm expanding my expertise toward full-stack engineering, including TypeScript, Cloudflare Workers, D1, R2, and SQL.
+
+I use AI-assisted development tools such as Codex, structured prompts, and project context to support engineering work, with human review and verification.
 
 ## Tech Stack
 
@@ -22,7 +24,23 @@ I'm expanding my backend engineering skills to build end-to-end commerce solutio
 
 ![Git](https://img.shields.io/badge/Git-15283B?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-15283B?style=flat-square&logo=github&logoColor=FFFFFF) ![Localization](https://img.shields.io/badge/Localization-15283B?style=flat-square&logo=flutter&logoColor=54C5F8)
 
-**Currently learning:** TypeScript · Cloudflare Workers · SQL · Backend engineering · Automated testing
+**Backend & Cloud — currently developing**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-15283B?style=flat-square&logo=typescript&logoColor=3178C6) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-15283B?style=flat-square&logo=cloudflare&logoColor=F38020) ![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-15283B?style=flat-square&logo=cloudflare&logoColor=F38020) ![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-15283B?style=flat-square&logo=cloudflare&logoColor=F38020) ![SQL](https://img.shields.io/badge/SQL-15283B?style=flat-square&logo=sqlite&logoColor=38BDF8)
+
+## Engineering Approach
+
+- Requirements analysis, modular architecture, and frontend/backend integration.
+- Database design, authentication, authorization, and security reviews.
+- Automated testing, code review, performance, and technical documentation.
+- Infrastructure selection and operating cost optimization based on project requirements.
+- AI-assisted engineering with Codex, structured prompting, and human verification.
+
+These are practices I am developing and integrating into my workflow, not claims of specialist certification or completed security audits.
+
+## Evidence & Project Documentation
+
+My portfolio is grounded in actual implementations. As projects progress, I aim to share verified technical decisions, architecture diagrams, test results, security findings, and cost comparisons. Planned work is distinguished from implemented and verified work.
 
 ## Featured Projects
 
