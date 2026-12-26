@@ -54,12 +54,16 @@ My portfolio is grounded in actual implementations. As projects progress, I aim 
 
 ## Current Focus
 
+**Tashtib Finder — In development and validation**
+
+A home services marketplace designed to connect customers with home finishing, engineering, and maintenance professionals, focusing on service requests, offer management, secure access, and user experience.
+
 **Smart Commerce Engine — In development**
 
-A commerce system for small supermarkets and restaurants, with a focus on maintainability, security, and affordable operation.
+A reusable commerce system designed to help supermarkets and small businesses adopt digital commerce, with a focus on modularity, customization, scalability, and cost-conscious infrastructure.
 
 ## Let's Connect
 
 Open to software development opportunities and freelance collaborations.
 
-[LinkedIn](https://www.linkedin.com/in/mostafa-munir-4312892a0/)
+[LinkedIn](https://www.linkedin.com/in/mostafamunir-dev/)
