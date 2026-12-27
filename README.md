@@ -45,12 +45,29 @@ My portfolio is grounded in actual implementations. As projects progress, I aim 
 
 ## Featured Projects
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| [Bookia](https://github.com/mostafamunir/bookia) | Bookstore app with authentication, search, cart and checkout | Flutter, BLoC, Dio, REST APIs |
-| [AtTask](https://github.com/mostafamunir/attask) | Task management app with local storage | Flutter, BLoC, Hive |
-| [BMI Calculator](https://github.com/mostafamunir/bmi-calculator) | BMI calculation and result interface | Flutter, Dart |
-| [Messenger UI](https://github.com/mostafamunir/messenger-ui) | Messaging interface showcase | Flutter, Dart |
+**[Bookia](https://github.com/mostafamunir/bookia)**
+
+Bookstore app with authentication, search, cart and checkout.
+
+*Flutter · BLoC · Dio · REST APIs*
+
+**[AtTask](https://github.com/mostafamunir/attask)**
+
+Task management app with local storage.
+
+*Flutter · BLoC · Hive*
+
+**[BMI Calculator](https://github.com/mostafamunir/bmi-calculator)**
+
+BMI calculation and result interface.
+
+*Flutter · Dart*
+
+**[Messenger UI](https://github.com/mostafamunir/messenger-ui)**
+
+Messaging interface showcase.
+
+*Flutter · Dart*
 
 ## Current Focus
 
